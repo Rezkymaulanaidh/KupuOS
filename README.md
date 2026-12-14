@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/branding/kupu-128.png" alt="Logo Kupu OS" width="96"></p>
+
 # Kupu OS
 
 Kupu OS adalah eksperimen sistem operasi untuk laptop lama. Basisnya Debian 13

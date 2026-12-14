@@ -201,7 +201,7 @@ Perangkat referensi final belum dipilih (Q1). Sampai ada unit tetap, setiap peng
         │  [teks] ketikan di launcher
         │  [suara, v0.2] PTT → cpal → PCM16 16 kHz mono
         ▼
- ┌─────────────┐   assistant.ask / stt.* (JSON-RPC, UDS 0600)
+ ┌─────────────┐   assistant.ask (stt.* di v0.2) — JSON-RPC, UDS 0600
  │  kupu-ui    │──────────────────────────────────────────────┐
  └─────────────┘                                              ▼
         ▲                                            ┌─────────────────┐
@@ -322,7 +322,7 @@ GRUB (quiet, tanpa plymouth)
 | Policy admin | `/etc/kupu/policy.toml` (root) | `0644` | Persisten |
 | Audit log | `~/.local/state/kupu/audit.jsonl` | `0600` | Rotasi 5 MB × 3 |
 | Riwayat percakapan | **memori saja** (default `history.persist=false`) | — | Hilang saat daemon restart |
-| Audio PTT | **memori saja** | — | Dihapus setelah STT |
+| Audio PTT (v0.2) | **memori saja** | — | Dihapus setelah STT |
 
 Tidak ada telemetry, tidak ada crash reporting otomatis.
 
@@ -609,7 +609,7 @@ Hidden ──toggle──► Idle ──submit──► Streaming ──done─�
 | Shortcut | Aksi | Implementasi |
 |---|---|---|
 | `Super+Space` | Toggle launcher | IceWM `keys` → `kupu-hotkey` (shell 2 baris) |
-| `Super+Alt+V` | Mulai/stop rekaman PTT | IceWM `keys` → `kupu-ui --ptt` (mengirim sinyal via socket toggle) |
+| `Super+Alt+V` (v0.2) | Mulai/stop rekaman PTT | IceWM `keys` → `kupu-ui --ptt` (mengirim sinyal via socket toggle) |
 | `Esc` | Sembunyikan / batalkan request | FLTK event handler |
 | `Ctrl+L` | Bersihkan transkrip | FLTK |
 | `Up` / `Down` | Riwayat prompt | FLTK |
@@ -641,7 +641,7 @@ Hidden ──toggle──► Idle ──submit──► Streaming ──done─�
 | Tab | Field | Validasi |
 |---|---|---|
 | **Provider** | `base_url`, `model`, `api_key` (masked), tombol `Tes Koneksi` | URL https; tes mengirim 1 request `max_tokens=1` dan menampilkan latensi/status |
-| **Suara** | `stt.base_url`, `stt.model`, `stt.api_key`, perangkat input (dropdown), tes rekam 3 s | Key opsional (fallback ke provider) |
+| **Suara** (v0.2) | `stt.base_url`, `stt.model`, `stt.api_key`, perangkat input (dropdown), tes rekam 3 s | Key opsional (fallback ke provider) |
 | **Izin** | Radio Level 1/2/3 + deskripsi konsekuensi + status `max_tier` dari admin | Level 3 menampilkan konfirmasi kedua ("Saya mengerti risikonya") |
 | **Tentang** | versi `kupud`/`kupu-ui`, status socket, RAM daemon, tautan PRD | Read-only |
 

@@ -1,0 +1,35 @@
+# Kupu98 — tema IceWM original bergaya klasik.
+# TODO(Fase 1, task 1.3): lengkapi aset XPM (titlebar, taskbar, menu, button).
+# Semua aset wajib karya original; dilarang memakai berkas Microsoft (PRD R7).
+
+ThemeName="Kupu98"
+Description="Kupu OS retro theme"
+Author="Kupu OS contributors"
+License="MIT OR Apache-2.0"
+
+ColorActiveTitleBar="rgb:00/00/80"
+ColorInactiveTitleBar="rgb:80/80/80"
+ColorActiveTitleText="rgb:FF/FF/FF"
+ColorInactiveTitleText="rgb:C0/C0/C0"
+ColorNormalBg="rgb:C0/C0/C0"
+ColorNormalText="rgb:00/00/00"
+ColorNormalButton="rgb:C0/C0/C0"
+ColorNormalButtonText="rgb:00/00/00"
+ColorActiveBorder="rgb:C0/C0/C0"
+ColorNormalBorder="rgb:80/80/80"
+ColorMenuBg="rgb:C0/C0/C0"
+ColorMenuText="rgb:00/00/00"
+ColorActiveMenuItem="rgb:00/00/80"
+ColorActiveMenuItemText="rgb:FF/FF/FF"
+ColorTooltipBg="rgb:FF/FF/E1"
+ColorTooltipText="rgb:00/00/00"
+
+TitleBarFontName="W95FA:size=11"
+MenuFontName="W95FA:size=11"
+StatusFontName="W95FA:size=11"
+ToolTipFontName="W95FA:size=11"
+
+TitleBarHeight=20
+BorderSizeX=3
+BorderSizeY=3
+GrabPtr=true

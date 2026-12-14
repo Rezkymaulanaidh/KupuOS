@@ -1,0 +1,4 @@
+# Kupu OS — eskalasi terkendali untuk operasi apt.
+# Hanya helper tunggal ini; payload dikirim lewat stdin, bukan argumen.
+# Validasi ulang (nama paket, origin repo, denylist) dilakukan di helper.
+ALL ALL=(root) NOPASSWD: /usr/libexec/kupu/kupu-helper

@@ -1,0 +1,18 @@
+[package]
+name = "kupu-cli"
+description = "kupu — CLI debug untuk daemon Kupu (tidak dikirim di rilis)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "kupu"
+path = "src/main.rs"
+
+[dependencies]
+kupu-core = { path = "../kupu-core" }
+anyhow = { workspace = true }
+serde_json = { workspace = true }
+rustix = { workspace = true }

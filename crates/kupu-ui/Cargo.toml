@@ -1,0 +1,25 @@
+[package]
+name = "kupu-ui"
+description = "kupu-ui — launcher, dialog konfirmasi, dan pengaturan FLTK Kupu OS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "kupu-ui"
+path = "src/main.rs"
+
+[features]
+default = []
+voice = ["dep:cpal"]
+
+[dependencies]
+kupu-core = { path = "../kupu-core" }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+fltk = { workspace = true }
+cpal = { workspace = true, optional = true }
+walkdir = { workspace = true }

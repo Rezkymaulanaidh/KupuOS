@@ -1,0 +1,8 @@
+// Kupu OS — izinkan pengguna lokal aktif di grup netdev mengelola Wi-Fi
+// tanpa agent polkit. Lihat PRD Appendix B.9.
+polkit.addRule(function (action, subject) {
+  if (action.id.indexOf("org.freedesktop.NetworkManager.") === 0 &&
+      subject.isInGroup("netdev") && subject.local && subject.active) {
+    return polkit.Result.YES;
+  }
+});

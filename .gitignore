@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+*.deb
+*.pdb
+.env
+secrets.toml
+audit.jsonl*

@@ -1,0 +1,4 @@
+# Kupu OS — keybinding global IceWM.
+# Super+Space membuka/menyembunyikan asisten; Super+Alt+V memulai PTT.
+key "Super+space" kupu-hotkey
+key "Super+Alt+v" kupu-hotkey --ptt

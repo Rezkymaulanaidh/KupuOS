@@ -1,0 +1,7 @@
+# Kupu OS — Start menu (retro).
+prog "Kupu Assistant    Super+Space" kupu-16.png kupu-hotkey
+prog "Terminal" xterm xterm
+prog "File Manager" folder mc
+prog "Pengaturan Kupu" kupu-16.png kupu-ui --settings
+separator
+prog "Logout" logout kupu-logout

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Kupu OS — wrapper tipis agar IceWM tidak perlu tahu detail argumen.
+exec kupu-ui "$@" --toggle

@@ -1,0 +1,31 @@
+[Unit]
+Description=Kupu AI Daemon
+Documentation=https://github.com/kupu-os/kupu-os/blob/main/docs/PRD.md
+After=pipewire.service graphical-session.target
+Wants=pipewire.service
+PartOf=graphical-session.target
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/kupud --socket %t/kupu/kupud.sock
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=5
+MemoryHigh=40M
+MemoryMax=64M
+TasksMax=64
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=no
+ReadWritePaths=%h %t/kupu
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=yes
+LockPersonality=yes
+Environment=RUST_LOG=info
+
+[Install]
+WantedBy=default.target

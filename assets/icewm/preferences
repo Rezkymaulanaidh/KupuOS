@@ -1,0 +1,16 @@
+# Kupu OS — IceWM preferences (potongan; lihat PRD Appendix B.6).
+Theme="Kupu98"
+FontNameXft="W95FA:size=11"
+TaskBarAtTop=0
+TaskBarShowClock=1
+TaskBarShowCPUStatus=0
+TaskBarShowMEMStatus=0
+TaskBarShowNetStatus=0
+TaskBarShowMailboxStatus=0
+TaskBarShowWindowListMenu=1
+ShowMenuButtonIcon="kupu-16.png"
+ShowTaskBar=1
+AutoHideTaskBar=0
+FocusMode=1
+OpaqueMove=1
+OpaqueResize=1
